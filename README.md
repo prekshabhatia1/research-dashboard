@@ -2,14 +2,10 @@
 
 AI-powered research platform for financial analysts. Type a natural language query — the AI agent fetches stock data, news, and SEC filings, then returns a structured, source-attributed report in seconds.
 
-**Option A** from the Klypup Applied AI Intern assessment.
+**Option A** 
 
 ---
 
-## Screenshots
-
-> Run the app and add screenshots here before submitting.
-> Suggested screens: Dashboard home, Research query + results, Saved reports list, Report detail with tags, Watchlist, Login/Signup.
 
 ---
 
